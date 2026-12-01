@@ -74,6 +74,8 @@ External panel parts are wired to labeled J2–J5 solder pads. Connect only comm
 
 ## Primary references
 
+**A02 update in R02.** Seeed's v24 STEP places the barrel at X −0.639, Y +7.009 mm relative to the installed header centre. The [optical revision](../../R02-optics/README.md) replaces the centred-lens assumption for that model. Header lift and the delivered camera lot still require measurement.
+
 - Module variants, pin maps, camera revisions, power observations and manufacturer CAD links. [Seeed product documentation](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) · [series datasheet, figures 7-1/7-2](https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf) · [older SKU sheet](https://files.seeedstudio.com/Bazaar/product_pdf/113991115.pdf) · [camera usage](https://wiki.seeedstudio.com/xiao_esp32s3_camera_usage/)
 - Alternative modular processor and optics. [Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) · [Camera Module 3](https://www.raspberrypi.com/products/camera-module-3/) · [Espressif module datasheet](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
 - Fixed supply, connector, source current and protection. [Raspberry Pi power supply](https://www.raspberrypi.com/products/micro-usb-power-supply/) · [Pololu 2586](https://www.pololu.com/product/2586) · [USB-IF Type-C source/sink current behaviour, §2.3.4](https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019_0.pdf) · [Littelfuse 1812L](https://www.littelfuse.com/assetdocs/resettable-ptcs-1812l-datasheet?assetguid=ca5c80cb-504e-4a8a-8e74-0107520a1717) · [Vishay 1N5817](https://www.vishay.com/docs/88525/1n5817.pdf)

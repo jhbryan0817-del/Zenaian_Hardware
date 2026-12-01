@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="120mm" viewBox="0 0 180 120">
+  <rect width="180" height="120" fill="white"/>
+  <rect x="1" y="1" width="178" height="118" fill="none" stroke="#111" stroke-width="2"/>
+  <g font-family="Arial,sans-serif" fill="#111" font-size="12" font-weight="bold">
+    <text x="6" y="16">A1</text><text x="152" y="16">B2</text>
+    <text x="6" y="114">C3</text><text x="152" y="114">D4</text>
+  </g>
+  <g fill="#111"><path d="M12 35h8v50h-8z M28 35h8v50h-8z M44 35h8v50h-8z M60 35h8v50h-8z"/>
+  <path d="M109 35h55v8h-55z M109 51h55v8h-55z M109 67h55v8h-55z M109 83h55v8h-55z"/></g>
+  <g fill="none" stroke="#111"><circle cx="89" cy="60" r="12"/><path d="M73 60h32 M89 44v32"/></g>
+  <text x="90" y="16" text-anchor="middle" font-family="Arial,sans-serif" font-size="5">ZHO LAB CAMERA · R01</text>
+  <path d="M65 106h50m-50-2v4m50-4v4" fill="none" stroke="black"/>
+  <text x="90" y="114" text-anchor="middle" font-family="Arial,sans-serif" font-size="4">50 mm calibration</text>
+</svg>

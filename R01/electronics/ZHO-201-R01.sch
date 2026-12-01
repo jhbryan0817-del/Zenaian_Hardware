@@ -333,6 +333,7 @@
             <text x="5" y="-4" size="1.6" layer="97">J1 receives only VBUS and GND from the captive USB supply. SW1 opens module power.</text>
             <text x="5" y="-8" size="1.6" layer="97">J3 uses D0 internal pull-up. D6/TX and D7/RX on the module header are service points. No external VCC.</text>
             <text x="5" y="-12" size="1.6" layer="97">LED1 yellow = powered. LED2 red = capturing. A is anode. K is cathode. Verify harness polarity.</text>
+            <text x="5" y="-16" size="1.6" layer="97">U1 3V3 and D2-D10 have no carrier nets. J1 supplies GND; MOD_VIN is externally powered through F1, SW1 and D1.</text>
           </plain>
           <instances>
             <instance part="J1" gate="G$1" x="20.32" y="111.76"/>

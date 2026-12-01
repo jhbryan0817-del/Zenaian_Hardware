@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80mm" height="56mm" viewBox="0 0 80 56">
+  <title>R02 faceplate marking proof. All dimensions in mm. Orientation for ON and OFF awaits switch continuity test.</title>
+  <g id="reference_geometry_only" fill="#fbfaf5" stroke="#91a5a5" stroke-width=".18">
+    <rect x=".1" y=".1" width="79.8" height="55.8"/>
+    <g fill="white"><circle cx="39.361" cy="20.991" r="10"/><circle cx="20" cy="14" r="1.6"/><circle cx="28" cy="12" r="1.6"/>
+      <circle cx="14" cy="26" r="3.5"/><circle cx="66" cy="26" r="3.25"/>
+      <circle cx="6" cy="6" r="1.4"/><circle cx="74" cy="6" r="1.4"/><circle cx="6" cy="50" r="1.4"/><circle cx="74" cy="50" r="1.4"/>
+    </g>
+  </g>
+  <g id="marking_artwork" fill="#172e34" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+    <text x="40" y="7" font-size="3.6">LAB CAMERA</text>
+    <text x="20" y="18.5" font-size="1.65">POWER</text><text x="25.8" y="16.2" font-size="1.65">CAPTURE</text>
+    <text x="14" y="33" font-size="2.1">ARM</text><text x="66" y="19" font-size="2">ON</text><text x="66" y="33" font-size="2">OFF</text>
+    <text x="40" y="47" font-size="2.1">ZHO-110  /  R02</text>
+  </g>
+</svg>
