@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.2">
+  <drawing>
+    <settings>
+      <setting alwaysvectorfont="no"/>
+      <setting verticaltext="up"/>
+    </settings>
+    <grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance=".01" altunitdist="inch" altunit="inch"/>
+    <layers>
+      <layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+      <layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+      <layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+      <layer number="18" name="Vias" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="19" name="Unrouted" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="20" name="Dimension" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="23" name="tOrigins" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="24" name="bOrigins" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="29" name="tStop" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="30" name="bStop" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="31" name="tCream" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="32" name="bCream" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="35" name="tGlue" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="36" name="bGlue" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="39" name="tKeepout" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="40" name="bKeepout" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="41" name="tRestrict" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="42" name="bRestrict" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="43" name="vRestrict" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="44" name="Drills" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="45" name="Holes" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="46" name="Milling" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="47" name="Measures" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="91" name="Nets" color="2" fill="1" visible="yes" active="yes"/>
+      <layer number="92" name="Busses" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="93" name="Pins" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes"/>
+      <layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes"/>
+      <layer number="98" name="Guide" color="7" fill="1" visible="yes" active="yes"/>
+    </layers>
+    <board>
+      <plain>
+        <wire x1="0" y1="0" x2="54" y2="0" width="0" layer="20"/>
+        <wire x1="54" y1="0" x2="54" y2="36" width="0" layer="20"/>
+        <wire x1="54" y1="36" x2="0" y2="36" width="0" layer="20"/>
+        <wire x1="0" y1="36" x2="0" y2="0" width="0" layer="20"/>
+        <hole x="3" y="3" drill="2.4"/>
+        <hole x="3" y="33" drill="2.4"/>
+        <hole x="51" y="3" drill="2.4"/>
+        <hole x="51" y="33" drill="2.4"/>
+        <text x="16" y="3" size="1.15" layer="21">ZHO-201  R01</text>
+        <text x="41" y="8" size="1.15" layer="21">CAMERA</text>
+      </plain>
+      <libraries>
+        <library name="ZHO-200-R01">
+          <packages>
+            <package name="XIAO-2X7">
+              <description>R01 preliminary land pattern; inspect against the selected ordering code and first article.</description>
+              <pad name="D0" x="-7.62" y="7.62" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D1" x="-7.62" y="5.08" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D2" x="-7.62" y="2.54" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D3" x="-7.62" y="0.0" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D4" x="-7.62" y="-2.54" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D5" x="-7.62" y="-5.08" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D6" x="-7.62" y="-7.62" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="5V" x="7.62" y="7.62" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="GND" x="7.62" y="5.08" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="3V3" x="7.62" y="2.54" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D10" x="7.62" y="0.0" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D9" x="7.62" y="-2.54" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D8" x="7.62" y="-5.08" drill="1.05" diameter="1.85" shape="round"/>
+              <pad name="D7" x="7.62" y="-7.62" drill="1.05" diameter="1.85" shape="round"/>
+              <wire x1="-8.9" y1="-10.5" x2="8.9" y2="-10.5" width="0.15" layer="51"/>
+              <wire x1="8.9" y1="-10.5" x2="8.9" y2="10.5" width="0.15" layer="51"/>
+              <wire x1="8.9" y1="10.5" x2="-8.9" y2="10.5" width="0.15" layer="51"/>
+              <wire x1="-8.9" y1="10.5" x2="-8.9" y2="-10.5" width="0.15" layer="51"/>
+              <wire x1="-4" y1="10.5" x2="4" y2="10.5" width="0.25" layer="21"/>
+              <text x="-6" y="-12.5" size="1.15" layer="25">&gt;NAME</text>
+            </package>
+            <package name="WIRE-2">
+              <description>R01 preliminary land pattern; inspect against the selected ordering code and first article.</description>
+              <pad name="1" x="0" y="0" drill="1.1" diameter="1.85" shape="round"/>
+              <pad name="2" x="0" y="-2.54" drill="1.1" diameter="1.85" shape="round"/>
+              <text x="-2" y="2.4" size="1.15" layer="25">&gt;NAME</text>
+            </package>
+            <package name="DO41-P10">
+              <description>R01 preliminary land pattern; inspect against the selected ordering code and first article.</description>
+              <pad name="A" x="0" y="0" drill="1.1" diameter="1.85" shape="round"/>
+              <pad name="K" x="10.16" y="0" drill="1.1" diameter="1.85" shape="round"/>
+              <wire x1="2.5" y1="-1.3" x2="7.7" y2="-1.3" width="0.18" layer="21"/>
+              <wire x1="7.7" y1="-1.3" x2="7.7" y2="1.3" width="0.18" layer="21"/>
+              <wire x1="7.7" y1="1.3" x2="2.5" y2="1.3" width="0.18" layer="21"/>
+              <wire x1="2.5" y1="1.3" x2="2.5" y2="-1.3" width="0.18" layer="21"/>
+              <wire x1="6.8" y1="-1.3" x2="6.8" y2="1.3" width="0.3" layer="21"/>
+              <text x="-2" y="2.4" size="1.15" layer="25">&gt;NAME</text>
+            </package>
+            <package name="R0805">
+              <description>R01 preliminary land pattern; inspect against the selected ordering code and first article.</description>
+              <smd name="1" x="-0.95" y="0" dx="1.1" dy="1.3" layer="1"/>
+              <smd name="2" x="0.95" y="0" dx="1.1" dy="1.3" layer="1"/>
+              <text x="2.15" y="-0.5" size="1.15" layer="25">&gt;NAME</text>
+            </package>
+            <package name="C0805">
+              <description>R01 preliminary land pattern; inspect against the selected ordering code and first article.</description>
+              <smd name="1" x="-0.95" y="0" dx="1.1" dy="1.3" layer="1"/>
+              <smd name="2" x="0.95" y="0" dx="1.1" dy="1.3" layer="1"/>
+              <text x="2.15" y="-0.5" size="1.15" layer="25">&gt;NAME</text>
+            </package>
+            <package name="PPTC1812">
+              <description>R01 preliminary land pattern; inspect against the selected ordering code and first article.</description>
+              <smd name="1" x="-2.15" y="0" dx="2.2" dy="3.4" layer="1"/>
+              <smd name="2" x="2.15" y="0" dx="2.2" dy="3.4" layer="1"/>
+              <text x="-2" y="2.4" size="1.15" layer="25">&gt;NAME</text>
+            </package>
+          </packages>
+        </library>
+      </libraries>
+      <attributes/>
+      <variantdefs/>
+      <classes>
+        <class number="0" name="default" width="0" drill="0"/>
+      </classes>
+      <designrules name="ZHO-R01-review">
+        <description language="en">2 layers; conservative design targets. Compare signed supplier stack and DFM before CAM.</description>
+        <param name="layerSetup" value="(1*16)"/>
+        <param name="mdWireWire" value="0.25mm"/>
+        <param name="mdWirePad" value="0.25mm"/>
+        <param name="mdWireSmd" value="0.25mm"/>
+        <param name="mdPadPad" value="0.25mm"/>
+        <param name="mdPadSmd" value="0.25mm"/>
+        <param name="mdSmdSmd" value="0.25mm"/>
+        <param name="mdCopperDimension" value="0.5mm"/>
+        <param name="msWidth" value="0.3mm"/>
+        <param name="msDrill" value="0.35mm"/>
+      </designrules>
+      <elements>
+        <element name="J1" library="ZHO-200-R01" package="WIRE-2" value="SUPPLY + / GND" x="5" y="26"/>
+        <element name="F1" library="ZHO-200-R01" package="PPTC1812" value="1812L110/16" x="10" y="26"/>
+        <element name="J2" library="ZHO-200-R01" package="WIRE-2" value="SW1 COM / ON" x="15" y="26"/>
+        <element name="D1" library="ZHO-200-R01" package="DO41-P10" value="1N5817" x="17" y="31.3"/>
+        <element name="U1" library="ZHO-200-R01" package="XIAO-2X7" value="XIAO S3 SENSE" x="27" y="18"/>
+        <element name="J3" library="ZHO-200-R01" package="WIRE-2" value="SW2 ARM / GND" x="8" y="12"/>
+        <element name="R1" library="ZHO-200-R01" package="R0805" value="680R" x="38" y="30"/>
+        <element name="J4" library="ZHO-200-R01" package="WIRE-2" value="LED1 A / K" x="44" y="30"/>
+        <element name="R2" library="ZHO-200-R01" package="R0805" value="330R" x="13" y="20"/>
+        <element name="J5" library="ZHO-200-R01" package="WIRE-2" value="LED2 A / K" x="8" y="20"/>
+        <element name="C1" library="ZHO-200-R01" package="C0805" value="10u 10V X7R" x="39" y="25"/>
+        <element name="C2" library="ZHO-200-R01" package="C0805" value="100n 16V X7R" x="39" y="21"/>
+        <element name="R3" library="ZHO-200-R01" package="R0805" value="4k7 BLEED" x="39" y="17"/>
+      </elements>
+      <signals>
+        <signal name="VBUS_IN">
+          <contactref element="J1" pad="1"/>
+          <contactref element="F1" pad="1"/>
+          <wire x1="5" y1="26" x2="7.85" y2="26" width="0.65" layer="1"/>
+        </signal>
+        <signal name="GND">
+          <contactref element="J1" pad="2"/>
+          <contactref element="U1" pad="GND"/>
+          <contactref element="J3" pad="2"/>
+          <contactref element="J4" pad="2"/>
+          <contactref element="J5" pad="2"/>
+          <contactref element="C1" pad="2"/>
+          <contactref element="C2" pad="2"/>
+          <contactref element="R3" pad="2"/>
+          <wire x1="5" y1="23.46" x2="5" y2="17.46" width="0.65" layer="16"/>
+          <wire x1="5" y1="17.46" x2="8" y2="17.46" width="0.65" layer="16"/>
+          <wire x1="8" y1="17.46" x2="5.5" y2="14.96" width="0.65" layer="16"/>
+          <wire x1="5.5" y1="14.96" x2="5.5" y2="11.96" width="0.65" layer="16"/>
+          <wire x1="5.5" y1="11.96" x2="8" y2="9.46" width="0.65" layer="16"/>
+          <wire x1="8" y1="9.46" x2="10.5" y2="6.96" width="0.65" layer="16"/>
+          <wire x1="10.5" y1="6.96" x2="36" y2="6.96" width="0.65" layer="16"/>
+          <wire x1="36" y1="6.96" x2="40" y2="10.96" width="0.65" layer="16"/>
+          <wire x1="40" y1="10.96" x2="40" y2="17.7" width="0.65" layer="16"/>
+          <wire x1="40" y1="17.7" x2="34.62" y2="23.08" width="0.65" layer="16"/>
+          <wire x1="34.62" y1="23.08" x2="39.38" y2="27.84" width="0.65" layer="16"/>
+          <wire x1="39.38" y1="27.84" x2="43.62" y2="27.84" width="0.65" layer="16"/>
+          <wire x1="43.62" y1="27.84" x2="44" y2="27.46" width="0.65" layer="16"/>
+          <wire x1="44" y1="27.46" x2="42.45" y2="27.46" width="0.65" layer="1"/>
+          <wire x1="42.45" y1="27.46" x2="39.95" y2="25" width="0.65" layer="1"/>
+          <wire x1="39.95" y1="25" x2="39.95" y2="21" width="0.65" layer="1"/>
+          <wire x1="39.95" y1="21" x2="39.95" y2="17" width="0.65" layer="1"/>
+        </signal>
+        <signal name="VBUS_FUSED">
+          <contactref element="F1" pad="2"/>
+          <contactref element="J2" pad="1"/>
+          <wire x1="12.15" y1="26" x2="15" y2="26" width="0.65" layer="1"/>
+        </signal>
+        <signal name="VBUS_ON">
+          <contactref element="J2" pad="2"/>
+          <contactref element="D1" pad="A"/>
+          <wire x1="15" y1="23.46" x2="17" y2="25.46" width="0.65" layer="16"/>
+          <wire x1="17" y1="25.46" x2="17" y2="31.3" width="0.65" layer="16"/>
+        </signal>
+        <signal name="MOD_VIN">
+          <contactref element="D1" pad="K"/>
+          <contactref element="U1" pad="5V"/>
+          <contactref element="R1" pad="1"/>
+          <contactref element="C1" pad="1"/>
+          <contactref element="C2" pad="1"/>
+          <contactref element="R3" pad="1"/>
+          <wire x1="27.16" y1="31.3" x2="30.24" y2="30" width="0.65" layer="1"/>
+          <wire x1="30.24" y1="30" x2="34.62" y2="25.62" width="0.65" layer="1"/>
+          <wire x1="34.62" y1="25.62" x2="37.43" y2="25.62" width="0.65" layer="1"/>
+          <wire x1="37.43" y1="25.62" x2="38.05" y2="25" width="0.65" layer="1"/>
+          <wire x1="38.05" y1="25" x2="38.05" y2="21" width="0.65" layer="1"/>
+          <wire x1="38.05" y1="21" x2="38.05" y2="17" width="0.65" layer="1"/>
+          <wire x1="27.16" y1="31.3" x2="29" y2="31.84" width="0.65" layer="1"/>
+          <wire x1="29" y1="31.84" x2="35.21" y2="31.84" width="0.65" layer="1"/>
+          <wire x1="35.21" y1="31.84" x2="37.05" y2="30" width="0.65" layer="1"/>
+        </signal>
+        <signal name="ARM_N">
+          <contactref element="U1" pad="D0"/>
+          <contactref element="J3" pad="1"/>
+          <wire x1="19.38" y1="25.62" x2="15.38" y2="21.62" width="0.35" layer="16"/>
+          <wire x1="15.38" y1="21.62" x2="15.38" y2="19.38" width="0.35" layer="16"/>
+          <wire x1="15.38" y1="19.38" x2="8" y2="12" width="0.35" layer="16"/>
+        </signal>
+        <signal name="CAP_ACTIVE">
+          <contactref element="U1" pad="D1"/>
+          <contactref element="R2" pad="2"/>
+          <wire x1="19.38" y1="23.08" x2="17.03" y2="23.08" width="0.35" layer="1"/>
+          <wire x1="17.03" y1="23.08" x2="13.95" y2="20" width="0.35" layer="1"/>
+        </signal>
+        <signal name="PWR_ANODE">
+          <contactref element="R1" pad="2"/>
+          <contactref element="J4" pad="1"/>
+          <wire x1="38.95" y1="30" x2="44" y2="30" width="0.35" layer="1"/>
+        </signal>
+        <signal name="CAP_ANODE">
+          <contactref element="R2" pad="1"/>
+          <contactref element="J5" pad="1"/>
+          <wire x1="12.05" y1="20" x2="8" y2="20" width="0.35" layer="1"/>
+        </signal>
+      </signals>
+    </board>
+  </drawing>
+</eagle>
