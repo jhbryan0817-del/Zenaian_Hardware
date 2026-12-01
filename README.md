@@ -1,5 +1,7 @@
 # Zenaian laboratory observation head
 
+**Current form-factor study:** [Two adjacent USB receiver bodies, one power plug and one mechanical dock](R03-concept/README.md). The freestanding R01/R02 design below is the earlier baseline.
+
 A visible, USB-powered instrument for single-shot observation of an authorized test display. A fresh button press initiates acquisition. The device sends the resulting VGA JPEG over Wi-Fi to an authenticated lab receiver. A front-panel switch disconnects power to the processor and camera. The stand carries the mechanical load independently of the display and its USB ports.
 
 **Engineering review · 1 December 2026.** R01 contains the native parametric Fusion baseline, custom carrier, editable engineering workbook, embedded software and validation records. R02 corrects the faceplate for the optical offset in Seeed's v24 reference model. Fabrication release remains open.

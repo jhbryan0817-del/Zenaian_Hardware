@@ -1,6 +1,6 @@
 # Engineering file inventory
 
-67 files are included in this review package, including this index. Paths are relative to the repository root. Independent CAD, EDA and software checks have the scope indicated in each row. No physical-device test is recorded.
+70 files are included in this review package, including this index. Paths are relative to the repository root. Independent CAD, EDA and software checks have the scope indicated in each row. No physical-device test is recorded.
 
 The latest integrated fit model is [R02](R02-optics/ZHO-110-integrated-R02.step). The native parametric Fusion baseline is [R01](R01/mechanical/ZHO-100-R01.f3d).
 
@@ -135,3 +135,11 @@ The latest integrated fit model is [R02](R02-optics/ZHO-110-integrated-R02.step)
 | [ZHO-110-section-R02.svg](R02-optics/ZHO-110-section-R02.svg) | R02 | Section computed from the integrated STEP through the v24 optical axis. Visually checked. |
 | [build_fusion_faceplate.py](R02-optics/build_fusion_faceplate.py) | R02 | Standalone parametric Fusion generator for revised plate. Syntax checked. Native R02 execution pending. |
 | [build_optical_revision.py](R02-optics/build_optical_revision.py) | R02 | Executed editable OCP assembly and faceplate generator. Includes positive-volume interference audit. |
+
+## R03 miniature feasibility
+
+| File | Revision | Purpose and verification |
+|---|---|---|
+| [Study](R03-concept/README.md) | R03 | Geometric estimate and published component and USB specifications. |
+| [Editable sketch](R03-concept/dual-receiver.svg) | R03 | Provisional dimensions and optical section. |
+| [Sketch preview](R03-concept/dual-receiver.png) | R03 | Rendered from the SVG. |
