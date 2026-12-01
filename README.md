@@ -8,6 +8,7 @@ A visible, USB-powered instrument for single-shot observation of an authorized t
 
 | Start with | What it contains |
 |---|---|
+| [Four exterior views](R02-optics/ZHO-110-product-views-R02.png) | Photo-style concept renders of the front panel, both sides and rear mounting bracket. The enclosure finish, switch and fasteners are illustrative. |
 | [R02 assembly and optical revision](R02-optics/README.md) | Latest integrated STEP with two manufacturer models, revised faceplate, drawings and measured reference optical axis |
 | [R01 native Fusion design](R01/mechanical/ZHO-100-R01.f3d) | 22 named parameters, editable feature history, housing, independent stand, component references and variable port-spacing gauge |
 | [R01 engineering package](R01/README.md) | Schematic, PCB, library, review Gerbers and drills, drawings, firmware, receiver and CNC review |

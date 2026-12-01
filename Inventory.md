@@ -1,6 +1,6 @@
 # Engineering file inventory
 
-66 files are included in this review package, including this index. Paths are relative to the repository root. Independent CAD, EDA and software checks have the scope indicated in each row. No physical-device test is recorded.
+67 files are included in this review package, including this index. Paths are relative to the repository root. Independent CAD, EDA and software checks have the scope indicated in each row. No physical-device test is recorded.
 
 The latest integrated fit model is [R02](R02-optics/ZHO-110-integrated-R02.step). The native parametric Fusion baseline is [R01](R01/mechanical/ZHO-100-R01.f3d).
 
@@ -130,6 +130,7 @@ The latest integrated fit model is [R02](R02-optics/ZHO-110-integrated-R02.step)
 | [ZHO-102-faceplate-R02.step](R02-optics/ZHO-102-faceplate-R02.step) | R02 | Revised plate. B-rep and volume change checked after readback. |
 | [ZHO-102-marking-R02.svg](R02-optics/ZHO-102-marking-R02.svg) | R02 | Full-size revised panel artwork. Visually checked. Switch orientation awaits continuity test. |
 | [ZHO-110-integrated-R02.step](R02-optics/ZHO-110-integrated-R02.step) | R02 | 21 named occurrences with Seeed and Pololu references. Reopened, B-rep and pairwise overlaps checked. |
+| [ZHO-110-product-views-R02.png](R02-optics/ZHO-110-product-views-R02.png) | R02 | Four illustrative product renders based on the assembly and faceplate artwork. Appearance study. |
 | [ZHO-110-review-R02.png](R02-optics/ZHO-110-review-R02.png) | R02 | Two raster projections of the actual integrated STEP mesh. Visually checked. |
 | [ZHO-110-section-R02.svg](R02-optics/ZHO-110-section-R02.svg) | R02 | Section computed from the integrated STEP through the v24 optical axis. Visually checked. |
 | [build_fusion_faceplate.py](R02-optics/build_fusion_faceplate.py) | R02 | Standalone parametric Fusion generator for revised plate. Syntax checked. Native R02 execution pending. |
